@@ -19,7 +19,7 @@
     "author": "Binura Gunasekara",
     "homepage": "https://bgxcode.com/posts/typescript/ts-absolute-import-paths",
     "devDependencies": {
-        "tsc-watch": "^4.2.8",
+        "tsc-watch": "^4.6.2",
         "typescript": "^3.9.5"
     },
     "dependencies": {
